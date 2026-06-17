@@ -26,7 +26,7 @@
 
 Open-source tooling for **iOS security research**, **macOS Sequoia development**, and **Apple Silicon** daily drivers. Python projects use **uv**; shell bootstrap uses **Homebrew**. Research repos ship with clear disclaimers and documented device compatibility.
 
-- 🔓 Maintaining a Python 3.12+ fork of ipwndfu for checkm8 / DFU work on arm64 Macs
+- 🔬 **ipwndfu-py312** — Apple DFU diagnostics toolkit (Python 3.12, macOS arm64): Port DFU decode, libirecovery-compatible AP identification, JSON CLI
 - 🍺 Curated Homebrew bundles for M-series dev machines
 - ⚙️ Bash dotfiles tuned for Cursor, uv, Node, and Bun
 
